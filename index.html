@@ -1,0 +1,1969 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitMitra | Premium Gym & Fitness Centre - Jubilee Hills, Hyderabad</title>
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              orange: '#FF5E00',
+              orangeHover: '#E05300',
+              black: '#0A0A0C',
+              charcoal: '#141418',
+              card: '#1C1C22',
+              border: '#2A2A34',
+              muted: '#9E9EA8'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            heading: ['Montserrat', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  
+  <!-- Google Fonts & Lucide Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    body {
+      background-color: #0A0A0C;
+      color: #F4F4F6;
+      font-family: 'Inter', sans-serif;
+    }
+    .font-heading {
+      font-family: 'Montserrat', sans-serif;
+    }
+    .orange-gradient-text {
+      background: linear-gradient(135deg, #FF7A1A 0%, #FF3D00 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 6px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-track {
+      background: #141418;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background: #2A2A34;
+      border-radius: 3px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+      background: #FF5E00;
+    }
+  </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col">
+
+  <!-- ================= TOP NAVIGATION ================= -->
+  <nav class="sticky top-0 z-40 bg-brand-black/90 backdrop-blur-md border-b border-brand-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Logo -->
+      <a href="#home" class="flex items-center space-x-3 group">
+        <div class="w-11 h-11 rounded-xl bg-brand-orange flex items-center justify-center text-black font-heading font-black text-2xl tracking-tighter shadow-lg shadow-brand-orange/30 group-hover:scale-105 transition-transform">
+          FM
+        </div>
+        <div>
+          <span class="font-heading font-black text-2xl tracking-wider text-white">FIT<span class="text-brand-orange">MITRA</span></span>
+          <span class="block text-[10px] tracking-widest text-brand-muted uppercase font-semibold">Hyderabad Fitness Hub</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <div class="hidden md:flex items-center space-x-8 text-sm font-semibold tracking-wide">
+        <a href="#about" class="text-gray-300 hover:text-brand-orange transition-colors">About</a>
+        <a href="#programs" class="text-gray-300 hover:text-brand-orange transition-colors">Programs</a>
+        <a href="#facilities" class="text-gray-300 hover:text-brand-orange transition-colors">Facilities</a>
+        <a href="#trainers" class="text-gray-300 hover:text-brand-orange transition-colors">Trainers</a>
+        <a href="#pricing" class="text-gray-300 hover:text-brand-orange transition-colors">Memberships</a>
+        <a href="#contact" class="text-gray-300 hover:text-brand-orange transition-colors">Contact</a>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="flex items-center space-x-3">
+        <button onclick="toggleAssistant(true)" class="hidden sm:inline-flex items-center space-x-2 bg-brand-orange/10 hover:bg-brand-orange/20 text-brand-orange border border-brand-orange/30 px-4 py-2.5 rounded-full text-sm font-semibold transition-all">
+          <i data-lucide="sparkles" class="w-4 h-4"></i>
+          <span>Chat with Assistant</span>
+        </button>
+
+        <button onclick="toggleAdminModal(true)" class="inline-flex items-center space-x-1.5 bg-brand-card hover:bg-brand-border text-gray-300 px-3.5 py-2 rounded-lg text-xs font-medium border border-brand-border transition-colors">
+          <i data-lucide="lock" class="w-3.5 h-3.5 text-brand-orange"></i>
+          <span>Admin</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section id="home" class="relative min-h-[85vh] flex items-center justify-center overflow-hidden bg-brand-black">
+    <div class="absolute inset-0 z-0">
+      <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=2070&auto=format&fit=crop" 
+           alt="FitMitra Gym Floor" 
+           class="w-full h-full object-cover opacity-25 filter brightness-75 contrast-125" />
+      <div class="absolute inset-0 bg-gradient-to-t from-brand-black via-brand-black/70 to-transparent"></div>
+    </div>
+
+    <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 text-center py-20">
+      <div class="inline-flex items-center space-x-2 bg-brand-orange/15 border border-brand-orange/30 px-4 py-1.5 rounded-full mb-6">
+        <span class="w-2 h-2 rounded-full bg-brand-orange animate-ping"></span>
+        <span class="text-xs uppercase tracking-widest font-bold text-brand-orange">Jubilee Hills & Madhapur, Hyderabad</span>
+      </div>
+
+      <h1 class="text-4xl sm:text-6xl md:text-7xl font-heading font-black tracking-tight text-white mb-6 uppercase">
+        Transform Your Body. <br/>
+        <span class="orange-gradient-text">Empower Your Life.</span>
+      </h1>
+
+      <p class="max-w-2xl mx-auto text-base sm:text-lg text-gray-300 font-normal mb-10 leading-relaxed">
+        Experience Hyderabad's premier strength & conditioning center with imported biomechanical equipment, certified elite coaches, and tailored fitness journeys.
+      </p>
+
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <button onclick="startTrialEnquiry()" class="w-full sm:w-auto bg-brand-orange hover:bg-brand-orangeHover text-black font-heading font-extrabold px-8 py-4 rounded-xl shadow-xl shadow-brand-orange/30 transition-all transform hover:-translate-y-0.5 flex items-center justify-center space-x-2 text-base uppercase tracking-wider">
+          <span>Start Your Fitness Journey</span>
+          <i data-lucide="arrow-right" class="w-5 h-5"></i>
+        </button>
+
+        <a id="heroWhatsappBtn" href="#" target="_blank" class="w-full sm:w-auto bg-emerald-600 hover:bg-emerald-500 text-white font-semibold px-8 py-4 rounded-xl transition-all flex items-center justify-center space-x-2 text-base shadow-lg shadow-emerald-900/20">
+          <i data-lucide="message-circle" class="w-5 h-5"></i>
+          <span>Enquire on WhatsApp</span>
+        </a>
+      </div>
+
+      <!-- Quick Highlights -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-16 pt-10 border-t border-brand-border/60 max-w-4xl mx-auto">
+        <div>
+          <p class="text-2xl sm:text-3xl font-heading font-black text-brand-orange">12,000+</p>
+          <p class="text-xs text-brand-muted uppercase tracking-wider mt-1">Sq. Ft. Training Area</p>
+        </div>
+        <div>
+          <p class="text-2xl sm:text-3xl font-heading font-black text-white">100%</p>
+          <p class="text-xs text-brand-muted uppercase tracking-wider mt-1">Certified Trainers</p>
+        </div>
+        <div>
+          <p class="text-2xl sm:text-3xl font-heading font-black text-brand-orange">5:30 AM</p>
+          <p class="text-xs text-brand-muted uppercase tracking-wider mt-1">Early Bird Sessions</p>
+        </div>
+        <div>
+          <p class="text-2xl sm:text-3xl font-heading font-black text-white">4.9 ★</p>
+          <p class="text-xs text-brand-muted uppercase tracking-wider mt-1">Hyderabad Member Rating</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT SECTION ================= -->
+  <section id="about" class="py-20 bg-brand-charcoal border-t border-brand-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <div class="inline-flex items-center space-x-2 text-brand-orange font-semibold text-xs tracking-widest uppercase mb-3">
+            <i data-lucide="shield-check" class="w-4 h-4"></i>
+            <span>About FitMitra Hyderabad</span>
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-heading font-black uppercase tracking-tight text-white mb-6">
+            Where Science, Strength & <span class="text-brand-orange">Community</span> Meet
+          </h2>
+          <p class="text-gray-300 leading-relaxed mb-6" id="aboutText">
+            FitMitra is built on one simple belief: fitness is not a seasonal habit, but a lifelong friendship with your own body. Located in the heart of Jubilee Hills, Hyderabad, our gym brings together world-class equipment, dedicated coaches, and a welcoming atmosphere designed for both beginners taking their first step and seasoned athletes pushing their limits.
+          </p>
+          
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+            <div class="flex items-start space-x-3 p-4 bg-brand-card rounded-xl border border-brand-border">
+              <i data-lucide="check-circle-2" class="w-5 h-5 text-brand-orange mt-0.5 flex-shrink-0"></i>
+              <div>
+                <h4 class="font-bold text-white text-sm">No False Promises</h4>
+                <p class="text-xs text-gray-400 mt-1">Honest fitness plans, no crash diets or unrealistic claims.</p>
+              </div>
+            </div>
+            <div class="flex items-start space-x-3 p-4 bg-brand-card rounded-xl border border-brand-border">
+              <i data-lucide="users-2" class="w-5 h-5 text-brand-orange mt-0.5 flex-shrink-0"></i>
+              <div>
+                <h4 class="font-bold text-white text-sm">Dedicated Coaches</h4>
+                <p class="text-xs text-gray-400 mt-1">Full floor support for posture, technique, and injury prevention.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex items-center space-x-6 text-sm">
+            <div class="flex items-center space-x-2 text-gray-300">
+              <i data-lucide="clock" class="w-4 h-4 text-brand-orange"></i>
+              <span id="timingPill">Mon-Sat: 5:30 AM - 10:30 PM | Sun: 6 AM - 1 PM</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative">
+          <div class="relative rounded-2xl overflow-hidden border border-brand-border shadow-2xl">
+            <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=1200&auto=format&fit=crop" 
+                 alt="FitMitra Gym Equipment" 
+                 class="w-full h-[440px] object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end p-6">
+              <div>
+                <span class="text-xs uppercase font-bold text-brand-orange tracking-wider">World Class Gear</span>
+                <p class="text-lg font-heading font-bold text-white">Biomechanically Tuned Machines & Free Weights</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FITNESS PROGRAMS SECTION ================= -->
+  <section id="programs" class="py-20 bg-brand-black">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs uppercase font-bold text-brand-orange tracking-widest">Our Expertise</span>
+        <h2 class="text-3xl sm:text-5xl font-heading font-black text-white uppercase tracking-tight mt-2">
+          Fitness Programs & Services
+        </h2>
+        <p class="text-gray-400 text-sm sm:text-base mt-4">
+          Structured workouts tailored to your lifestyle, body composition, and goals.
+        </p>
+      </div>
+
+      <!-- Programs Grid -->
+      <div id="programsContainer" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Rendered dynamically from AppState -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= GYM FACILITIES SECTION ================= -->
+  <section id="facilities" class="py-20 bg-brand-charcoal border-t border-brand-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-xs uppercase font-bold text-brand-orange tracking-widest">Hygiene & Comfort</span>
+        <h2 class="text-3xl sm:text-4xl font-heading font-black text-white uppercase tracking-tight mt-2">
+          Gym Facilities & Amenities
+        </h2>
+        <p class="text-gray-400 text-sm mt-3">
+          Every corner of FitMitra is engineered for safety, motivation, and total focus.
+        </p>
+      </div>
+
+      <!-- Facility Tags List -->
+      <div id="facilitiesPillsContainer" class="flex flex-wrap justify-center gap-3 max-w-4xl mx-auto mb-12">
+        <!-- Rendered from AppState -->
+      </div>
+
+      <!-- Photo Gallery Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="group relative overflow-hidden rounded-xl border border-brand-border bg-brand-card aspect-video">
+          <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?q=80&w=800&auto=format&fit=crop" alt="Free Weights Area" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent p-5 flex items-end">
+            <div>
+              <p class="font-heading font-bold text-white text-base">Heavy Strength Arena</p>
+              <p class="text-xs text-gray-300">Olympic bars, bumper plates, & power cages</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-xl border border-brand-border bg-brand-card aspect-video">
+          <img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?q=80&w=800&auto=format&fit=crop" alt="Cardio Deck" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent p-5 flex items-end">
+            <div>
+              <p class="font-heading font-bold text-white text-base">Panoramic Cardio Deck</p>
+              <p class="text-xs text-gray-300">Interactive treadmills, ellipticals & spin bikes</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-xl border border-brand-border bg-brand-card aspect-video">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=800&auto=format&fit=crop" alt="Group Studio" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent p-5 flex items-end">
+            <div>
+              <p class="font-heading font-bold text-white text-base">Aero & Yoga Studio</p>
+              <p class="text-xs text-gray-300">Acoustic cushioned sprung flooring for joints</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TRAINERS SECTION ================= -->
+  <section id="trainers" class="py-20 bg-brand-black">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs uppercase font-bold text-brand-orange tracking-widest">Certified Mentors</span>
+        <h2 class="text-3xl sm:text-5xl font-heading font-black text-white uppercase tracking-tight mt-2">
+          Trainer Profiles & Coaches
+        </h2>
+        <p class="text-gray-400 text-sm sm:text-base mt-4">
+          Learn correct movement patterns and achieve lasting results with certified professionals.
+        </p>
+      </div>
+
+      <div id="trainersContainer" class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Rendered dynamically from AppState -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MEMBERSHIP PLANS & PRICING ================= -->
+  <section id="pricing" class="py-20 bg-brand-charcoal border-t border-brand-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs uppercase font-bold text-brand-orange tracking-widest">Transparent Investment</span>
+        <h2 class="text-3xl sm:text-5xl font-heading font-black text-white uppercase tracking-tight mt-2">
+          Membership Plans & Pricing
+        </h2>
+        <p class="text-gray-400 text-sm sm:text-base mt-3">
+          All memberships include gym access, locker facilities, steam sessions, and general coaching guidance.
+        </p>
+      </div>
+
+      <div id="pricingContainer" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Rendered dynamically from AppState -->
+      </div>
+
+      <div class="mt-12 p-6 bg-brand-card rounded-2xl border border-brand-border text-center max-w-3xl mx-auto">
+        <div class="flex items-center justify-center space-x-2 text-brand-orange font-bold text-sm mb-2">
+          <i data-lucide="info" class="w-4 h-4"></i>
+          <span>Personal Training Packages</span>
+        </div>
+        <p class="text-sm text-gray-300">
+          Personal training (1-on-1 dedicated coaching) is customized according to individual goals, injury history, and schedule. Speak directly with our head coach or enquire through WhatsApp.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT & LOCATION ================= -->
+  <section id="contact" class="py-20 bg-brand-black">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+        <div>
+          <span class="text-xs uppercase font-bold text-brand-orange tracking-widest">Find Us in Hyderabad</span>
+          <h2 class="text-3xl sm:text-4xl font-heading font-black text-white uppercase tracking-tight mt-2 mb-6">
+            Visit FitMitra Fitness Hub
+          </h2>
+          
+          <div class="space-y-6 text-sm">
+            <div class="flex items-start space-x-4">
+              <div class="w-10 h-10 rounded-xl bg-brand-card border border-brand-border flex items-center justify-center text-brand-orange flex-shrink-0">
+                <i data-lucide="map-pin" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-white text-base">Gym Address</h4>
+                <p class="text-gray-300 mt-1" id="gymAddressDisplay">
+                  Plot 412, Road No. 36, Above Organic Hub, Jubilee Hills, Hyderabad, Telangana - 500033
+                </p>
+                <p class="text-xs text-brand-muted mt-1">Landmark: Opposite Metro Pillar 1642</p>
+              </div>
+            </div>
+
+            <div class="flex items-start space-x-4">
+              <div class="w-10 h-10 rounded-xl bg-brand-card border border-brand-border flex items-center justify-center text-brand-orange flex-shrink-0">
+                <i data-lucide="phone" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-white text-base">Phone & Enquiries</h4>
+                <p class="text-gray-300 mt-1 font-mono" id="gymPhoneDisplay">+91 98765 43210 / 040-23558899</p>
+                <p class="text-xs text-brand-muted mt-1">Lines open 6:00 AM - 10:00 PM</p>
+              </div>
+            </div>
+
+            <div class="flex items-start space-x-4">
+              <div class="w-10 h-10 rounded-xl bg-brand-card border border-brand-border flex items-center justify-center text-brand-orange flex-shrink-0">
+                <i data-lucide="clock" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-white text-base">Gym Timings</h4>
+                <p class="text-gray-300 mt-1" id="gymTimingsDisplay">
+                  Monday to Saturday: 5:30 AM – 10:30 PM<br/>
+                  Sunday: 6:00 AM – 1:00 PM (Recovery & Mobility)
+                </p>
+              </div>
+            </div>
+
+            <div class="pt-4 flex flex-wrap gap-4">
+              <a id="contactWhatsappBtn" href="#" target="_blank" class="bg-emerald-600 hover:bg-emerald-500 text-white font-semibold px-6 py-3 rounded-xl transition-all flex items-center space-x-2 text-sm shadow-lg shadow-emerald-900/30">
+                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                <span>Direct WhatsApp Chat</span>
+              </a>
+              <a id="contactCallBtn" href="tel:+919876543210" class="bg-brand-card hover:bg-brand-border border border-brand-border text-white font-semibold px-6 py-3 rounded-xl transition-all flex items-center space-x-2 text-sm">
+                <i data-lucide="phone-call" class="w-4 h-4 text-brand-orange"></i>
+                <span>Call Us Now</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Google Maps Embed Representation -->
+        <div class="rounded-2xl overflow-hidden border border-brand-border bg-brand-card h-[380px] relative shadow-xl">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.491295329864!2d78.40118437516603!3d17.43618368345892!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb9142e20b3c69%3A0xb563065a6b0c2d3a!2sRoad%20No.%2036%2C%20Jubilee%20Hills%2C%20Hyderabad%2C%20Telangana!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+            width="100%" 
+            height="100%" 
+            style="border:0; filter: grayscale(80%) invert(92%) contrast(85%);" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+          <div class="absolute bottom-4 left-4 right-4 bg-brand-black/90 backdrop-blur-md p-3 rounded-xl border border-brand-border flex items-center justify-between">
+            <div class="flex items-center space-x-2 text-xs">
+              <span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
+              <span class="text-white font-semibold">Free Valet Parking Available</span>
+            </div>
+            <a href="https://maps.google.com" target="_blank" class="text-xs text-brand-orange font-bold hover:underline">
+              Open in Maps &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-brand-charcoal border-t border-brand-border py-12 text-sm text-brand-muted mt-auto">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="flex items-center space-x-3">
+        <div class="w-8 h-8 rounded-lg bg-brand-orange flex items-center justify-center text-black font-heading font-black text-sm">FM</div>
+        <span class="text-white font-heading font-bold text-base">FITMITRA HYDERABAD</span>
+      </div>
+
+      <div class="flex items-center space-x-6 text-xs text-gray-400">
+        <span>&copy; 2026 FitMitra Fitness Hub. All rights reserved.</span>
+        <span>Jubilee Hills, Telangana</span>
+      </div>
+
+      <div class="flex items-center space-x-4">
+        <a href="#" class="w-9 h-9 rounded-full bg-brand-card hover:bg-brand-orange hover:text-black flex items-center justify-center transition-colors text-white">
+          <i data-lucide="instagram" class="w-4 h-4"></i>
+        </a>
+        <a href="#" class="w-9 h-9 rounded-full bg-brand-card hover:bg-brand-orange hover:text-black flex items-center justify-center transition-colors text-white">
+          <i data-lucide="facebook" class="w-4 h-4"></i>
+        </a>
+        <a href="#" class="w-9 h-9 rounded-full bg-brand-card hover:bg-brand-orange hover:text-black flex items-center justify-center transition-colors text-white">
+          <i data-lucide="youtube" class="w-4 h-4"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= STICKY FLOATING ACTION BUTTONS ================= -->
+  <div class="fixed bottom-6 right-6 z-50 flex flex-col items-end space-y-3">
+    <!-- WhatsApp Direct Button -->
+    <a id="floatingWhatsappBtn" href="#" target="_blank" class="group flex items-center bg-emerald-600 hover:bg-emerald-500 text-white p-3.5 rounded-full shadow-2xl transition-all transform hover:scale-105">
+      <i data-lucide="message-circle" class="w-6 h-6"></i>
+      <span class="max-w-0 overflow-hidden whitespace-nowrap group-hover:max-w-xs transition-all duration-300 text-xs font-bold font-sans px-0 group-hover:px-2">
+        Chat on WhatsApp
+      </span>
+    </a>
+
+    <!-- FitMitra AI Assistant Trigger -->
+    <button onclick="toggleAssistant(true)" class="relative flex items-center space-x-2.5 bg-brand-orange hover:bg-brand-orangeHover text-black font-heading font-black px-5 py-3.5 rounded-full shadow-2xl shadow-brand-orange/40 transition-all transform hover:scale-105">
+      <span class="relative flex h-3 w-3">
+        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-75"></span>
+        <span class="relative inline-flex rounded-full h-3 w-3 bg-black"></span>
+      </span>
+      <i data-lucide="bot" class="w-5 h-5"></i>
+      <span class="text-xs uppercase tracking-wider">FitMitra Assistant</span>
+    </button>
+  </div>
+
+  <!-- ================= FITMITRA AI CHAT ASSISTANT MODAL ================= -->
+  <div id="assistantModal" class="fixed inset-0 z-50 bg-black/70 backdrop-blur-sm hidden flex items-end sm:items-center justify-center p-0 sm:p-4">
+    <div class="bg-brand-charcoal border border-brand-border w-full sm:max-w-lg rounded-t-2xl sm:rounded-2xl shadow-2xl flex flex-col h-[90vh] sm:h-[650px] overflow-hidden">
+      
+      <!-- Chat Header -->
+      <div class="p-4 bg-brand-card border-b border-brand-border flex items-center justify-between">
+        <div class="flex items-center space-x-3">
+          <div class="relative">
+            <div class="w-10 h-10 rounded-xl bg-brand-orange text-black flex items-center justify-center font-heading font-black">
+              <i data-lucide="bot" class="w-6 h-6"></i>
+            </div>
+            <span class="absolute -bottom-0.5 -right-0.5 w-3 h-3 bg-emerald-500 border-2 border-brand-card rounded-full"></span>
+          </div>
+          <div>
+            <h3 class="font-heading font-bold text-white text-sm flex items-center space-x-2">
+              <span>FitMitra Assistant</span>
+              <span class="bg-brand-orange/20 text-brand-orange text-[10px] px-2 py-0.5 rounded-full font-mono">Hyderabad</span>
+            </h3>
+            <p class="text-xs text-brand-muted">Lead capture & Gym consultation</p>
+          </div>
+        </div>
+
+        <div class="flex items-center space-x-2">
+          <button onclick="resetChat()" title="Restart Chat" class="text-gray-400 hover:text-white p-1.5 rounded-lg hover:bg-brand-border transition-colors">
+            <i data-lucide="rotate-ccw" class="w-4 h-4"></i>
+          </button>
+          <button onclick="toggleAssistant(false)" class="text-gray-400 hover:text-white p-1.5 rounded-lg hover:bg-brand-border transition-colors">
+            <i data-lucide="x" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Quick Safety Badge -->
+      <div class="bg-brand-black/50 px-4 py-2 text-[11px] text-gray-400 border-b border-brand-border/60 flex items-center justify-between">
+        <span>🛡️ Certified coaching | No medical prescription</span>
+        <span class="text-brand-orange font-semibold">Jubilee Hills Centre</span>
+      </div>
+
+      <!-- Chat Messages Scroll Area -->
+      <div id="chatMessages" class="flex-1 overflow-y-auto p-4 space-y-4 custom-scrollbar bg-brand-black/30">
+        <!-- Messages will be appended here -->
+      </div>
+
+      <!-- Quick Option Pills Container -->
+      <div id="quickOptionsContainer" class="px-4 py-2 bg-brand-card/60 border-t border-brand-border/40 flex flex-wrap gap-1.5 min-h-[44px]">
+        <!-- Dynamic Option buttons -->
+      </div>
+
+      <!-- Chat Input Area -->
+      <div class="p-3 bg-brand-card border-t border-brand-border flex items-center space-x-2">
+        <input 
+          id="chatInput" 
+          type="text" 
+          placeholder="Type your reply or question..." 
+          class="flex-1 bg-brand-charcoal border border-brand-border rounded-xl px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-brand-orange"
+          onkeydown="if(event.key==='Enter') sendUserMessage()"
+        />
+        <button 
+          id="chatSendBtn"
+          onclick="sendUserMessage()" 
+          class="bg-brand-orange hover:bg-brand-orangeHover text-black p-3 rounded-xl transition-colors font-bold">
+          <i data-lucide="send" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ================= ADMIN LOGIN & DASHBOARD MODAL ================= -->
+  <div id="adminModal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-md hidden overflow-y-auto p-2 sm:p-6 flex items-center justify-center">
+    
+    <!-- LOGIN FORM CONTAINER (Shown if not logged in) -->
+    <div id="adminLoginForm" class="bg-brand-charcoal border border-brand-border max-w-md w-full rounded-2xl p-8 shadow-2xl relative">
+      <button onclick="toggleAdminModal(false)" class="absolute top-4 right-4 text-gray-400 hover:text-white p-1">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+
+      <div class="text-center mb-8">
+        <div class="w-12 h-12 rounded-xl bg-brand-orange text-black font-heading font-black text-2xl flex items-center justify-center mx-auto mb-3">
+          FM
+        </div>
+        <h2 class="text-2xl font-heading font-black uppercase text-white">Admin Dashboard</h2>
+        <p class="text-xs text-brand-muted mt-1">Gym Owner & Management Portal</p>
+      </div>
+
+      <div class="space-y-4">
+        <div>
+          <label class="block text-xs font-semibold text-gray-300 uppercase mb-1">Username</label>
+          <input id="adminUsername" type="text" value="admin" class="w-full bg-brand-card border border-brand-border rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-brand-orange font-mono" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-gray-300 uppercase mb-1">Password</label>
+          <input id="adminPassword" type="password" value="fitmitra2026" class="w-full bg-brand-card border border-brand-border rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-brand-orange font-mono" />
+        </div>
+        <div id="loginError" class="text-xs text-red-400 hidden">Invalid credentials. Try again.</div>
+
+        <button onclick="handleAdminLogin()" class="w-full bg-brand-orange hover:bg-brand-orangeHover text-black font-heading font-bold py-3.5 rounded-xl uppercase tracking-wider text-sm transition-colors mt-2">
+          Secure Login
+        </button>
+        <p class="text-[11px] text-center text-brand-muted">Demo credentials: <span class="text-white font-mono">admin</span> / <span class="text-white font-mono">fitmitra2026</span></p>
+      </div>
+    </div>
+
+    <!-- MAIN DASHBOARD (Shown when authenticated) -->
+    <div id="adminDashboard" class="bg-brand-charcoal border border-brand-border w-full max-w-7xl rounded-2xl shadow-2xl hidden flex flex-col max-h-[92vh] overflow-hidden my-auto">
+      
+      <!-- Dashboard Top Bar -->
+      <div class="p-5 bg-brand-card border-b border-brand-border flex flex-wrap items-center justify-between gap-4">
+        <div class="flex items-center space-x-3">
+          <div class="w-10 h-10 rounded-xl bg-brand-orange text-black font-heading font-black flex items-center justify-center">FM</div>
+          <div>
+            <h2 class="text-lg font-heading font-black text-white uppercase tracking-wide">FitMitra Gym Management</h2>
+            <p class="text-xs text-brand-muted">Hyderabad Center &bull; Lead CRM & Business CMS</p>
+          </div>
+        </div>
+
+        <!-- Tab Switcher -->
+        <div class="flex items-center space-x-2 bg-brand-black p-1 rounded-xl border border-brand-border text-xs">
+          <button id="tabBtnLeads" onclick="switchAdminTab('leads')" class="px-4 py-2 rounded-lg font-semibold bg-brand-orange text-black">
+            Enquiries & Leads (<span id="totalLeadsCount">0</span>)
+          </button>
+          <button id="tabBtnContent" onclick="switchAdminTab('content')" class="px-4 py-2 rounded-lg font-semibold text-gray-300 hover:text-white">
+            Gym Info & CMS
+          </button>
+        </div>
+
+        <div class="flex items-center space-x-3">
+          <button onclick="handleAdminLogout()" class="text-xs text-red-400 hover:text-red-300 bg-red-950/40 border border-red-800/40 px-3 py-2 rounded-lg flex items-center space-x-1">
+            <i data-lucide="log-out" class="w-3.5 h-3.5"></i>
+            <span>Logout</span>
+          </button>
+          <button onclick="toggleAdminModal(false)" class="text-gray-400 hover:text-white p-2">
+            <i data-lucide="x" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Scrollable Dashboard Content -->
+      <div class="flex-1 overflow-y-auto p-6 space-y-8 custom-scrollbar">
+
+        <!-- ================= TAB 1: LEADS MANAGEMENT ================= -->
+        <div id="adminTabLeads" class="space-y-8">
+          
+          <!-- Key Metrics Grid -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-3">
+            <div class="bg-brand-card p-3.5 rounded-xl border border-brand-border">
+              <p class="text-[10px] uppercase font-bold text-gray-400">Total Leads</p>
+              <p class="text-2xl font-heading font-black text-white mt-1" id="statTotalLeads">0</p>
+            </div>
+            <div class="bg-brand-card p-3.5 rounded-xl border border-red-900/40 bg-red-950/10">
+              <p class="text-[10px] uppercase font-bold text-red-400">🔥 Hot Leads</p>
+              <p class="text-2xl font-heading font-black text-red-400 mt-1" id="statHotLeads">0</p>
+            </div>
+            <div class="bg-brand-card p-3.5 rounded-xl border border-amber-900/40 bg-amber-950/10">
+              <p class="text-[10px] uppercase font-bold text-amber-400">⚡ Warm Leads</p>
+              <p class="text-2xl font-heading font-black text-amber-400 mt-1" id="statWarmLeads">0</p>
+            </div>
+            <div class="bg-brand-card p-3.5 rounded-xl border border-blue-900/40 bg-blue-950/10">
+              <p class="text-[10px] uppercase font-bold text-blue-400">❄️ Cold Leads</p>
+              <p class="text-2xl font-heading font-black text-blue-400 mt-1" id="statColdLeads">0</p>
+            </div>
+            <div class="bg-brand-card p-3.5 rounded-xl border border-brand-border">
+              <p class="text-[10px] uppercase font-bold text-gray-400">Membership</p>
+              <p class="text-2xl font-heading font-black text-white mt-1" id="statMembershipLeads">0</p>
+            </div>
+            <div class="bg-brand-card p-3.5 rounded-xl border border-brand-border">
+              <p class="text-[10px] uppercase font-bold text-gray-400">Personal Trg</p>
+              <p class="text-2xl font-heading font-black text-white mt-1" id="statPTLeads">0</p>
+            </div>
+            <div class="bg-brand-card p-3.5 rounded-xl border border-brand-border">
+              <p class="text-[10px] uppercase font-bold text-emerald-400">Visit Requests</p>
+              <p class="text-2xl font-heading font-black text-emerald-400 mt-1" id="statVisitRequests">0</p>
+            </div>
+            <div class="bg-brand-card p-3.5 rounded-xl border border-emerald-900/40 bg-emerald-950/20">
+              <p class="text-[10px] uppercase font-bold text-emerald-300">Confirmed</p>
+              <p class="text-2xl font-heading font-black text-emerald-300 mt-1" id="statConfirmedLeads">0</p>
+            </div>
+          </div>
+
+          <!-- Lead Filters & Search -->
+          <div class="flex flex-col sm:flex-row items-center justify-between gap-4 bg-brand-card p-4 rounded-xl border border-brand-border">
+            <div class="flex items-center space-x-2 w-full sm:w-80">
+              <i data-lucide="search" class="w-4 h-4 text-gray-400"></i>
+              <input id="leadSearchInput" oninput="renderAdminLeadsTable()" type="text" placeholder="Search by name, mobile, or goal..." class="bg-brand-charcoal border border-brand-border rounded-lg px-3 py-1.5 text-xs text-white w-full focus:outline-none focus:border-brand-orange" />
+            </div>
+
+            <div class="flex items-center space-x-3 w-full sm:w-auto">
+              <select id="priorityFilter" onchange="renderAdminLeadsTable()" class="bg-brand-charcoal border border-brand-border text-xs rounded-lg px-3 py-2 text-white focus:outline-none">
+                <option value="ALL">All Priorities</option>
+                <option value="Hot">🔥 Hot</option>
+                <option value="Warm">⚡ Warm</option>
+                <option value="Cold">❄️ Cold</option>
+              </select>
+
+              <select id="statusFilter" onchange="renderAdminLeadsTable()" class="bg-brand-charcoal border border-brand-border text-xs rounded-lg px-3 py-2 text-white focus:outline-none">
+                <option value="ALL">All Statuses</option>
+                <option value="New">New</option>
+                <option value="Contacted">Contacted</option>
+                <option value="Gym Visit Scheduled">Gym Visit Scheduled</option>
+                <option value="Trial Session Completed">Trial Session Completed</option>
+                <option value="Membership Interested">Membership Interested</option>
+                <option value="Membership Confirmed">Membership Confirmed</option>
+                <option value="Not Interested">Not Interested</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Leads Table -->
+          <div class="overflow-x-auto rounded-xl border border-brand-border bg-brand-card">
+            <table class="w-full text-left border-collapse text-xs">
+              <thead>
+                <tr class="bg-brand-black border-b border-brand-border text-gray-400 font-semibold uppercase tracking-wider">
+                  <th class="p-3.5">Customer Name</th>
+                  <th class="p-3.5">Mobile</th>
+                  <th class="p-3.5">Fitness Goal</th>
+                  <th class="p-3.5">Interested Program</th>
+                  <th class="p-3.5">Membership</th>
+                  <th class="p-3.5">Join Date</th>
+                  <th class="p-3.5">Workout Time</th>
+                  <th class="p-3.5">Priority</th>
+                  <th class="p-3.5">Date</th>
+                  <th class="p-3.5">Status</th>
+                  <th class="p-3.5 text-right">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="leadsTableBody" class="divide-y divide-brand-border">
+                <!-- Rendered dynamically -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- ================= TAB 2: GYM CONTENT & CMS ================= -->
+        <div id="adminTabContent" class="space-y-10 hidden">
+          
+          <!-- General Gym Info Form -->
+          <div class="bg-brand-card p-6 rounded-2xl border border-brand-border">
+            <h3 class="text-base font-heading font-bold text-white uppercase mb-4 flex items-center space-x-2">
+              <i data-lucide="building" class="w-4 h-4 text-brand-orange"></i>
+              <span>Gym Center Information (Hyderabad)</span>
+            </h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 text-xs">
+              <div>
+                <label class="block text-gray-400 mb-1">Gym Name</label>
+                <input id="cmsGymName" type="text" class="w-full bg-brand-charcoal border border-brand-border rounded-lg p-2.5 text-white" />
+              </div>
+              <div>
+                <label class="block text-gray-400 mb-1">Contact Mobile / Phone</label>
+                <input id="cmsGymPhone" type="text" class="w-full bg-brand-charcoal border border-brand-border rounded-lg p-2.5 text-white" />
+              </div>
+              <div>
+                <label class="block text-gray-400 mb-1">WhatsApp Business Number (with Country Code)</label>
+                <input id="cmsGymWhatsapp" type="text" placeholder="919876543210" class="w-full bg-brand-charcoal border border-brand-border rounded-lg p-2.5 text-white" />
+              </div>
+              <div class="sm:col-span-2">
+                <label class="block text-gray-400 mb-1">Gym Address</label>
+                <input id="cmsGymAddress" type="text" class="w-full bg-brand-charcoal border border-brand-border rounded-lg p-2.5 text-white" />
+              </div>
+              <div>
+                <label class="block text-gray-400 mb-1">Gym Timings</label>
+                <input id="cmsGymTimings" type="text" class="w-full bg-brand-charcoal border border-brand-border rounded-lg p-2.5 text-white" />
+              </div>
+            </div>
+            <button onclick="saveGymGeneralInfo()" class="mt-4 bg-brand-orange hover:bg-brand-orangeHover text-black font-bold text-xs px-5 py-2.5 rounded-lg transition-colors">
+              Save Center Details
+            </button>
+          </div>
+
+          <!-- Programs CMS -->
+          <div class="bg-brand-card p-6 rounded-2xl border border-brand-border">
+            <div class="flex items-center justify-between mb-4">
+              <h3 class="text-base font-heading font-bold text-white uppercase flex items-center space-x-2">
+                <i data-lucide="dumbbell" class="w-4 h-4 text-brand-orange"></i>
+                <span>Fitness Programs & Services</span>
+              </h3>
+              <button onclick="openNewProgramModal()" class="bg-brand-orange/20 text-brand-orange hover:bg-brand-orange hover:text-black border border-brand-orange/40 text-xs font-bold px-3 py-1.5 rounded-lg transition-all">
+                + Add Program
+              </button>
+            </div>
+            <div id="cmsProgramsList" class="space-y-3">
+              <!-- Rendered via JS -->
+            </div>
+          </div>
+
+          <!-- Membership Plans CMS -->
+          <div class="bg-brand-card p-6 rounded-2xl border border-brand-border">
+            <div class="flex items-center justify-between mb-4">
+              <h3 class="text-base font-heading font-bold text-white uppercase flex items-center space-x-2">
+                <i data-lucide="credit-card" class="w-4 h-4 text-brand-orange"></i>
+                <span>Membership Plans & Pricing</span>
+              </h3>
+              <button onclick="openNewPlanModal()" class="bg-brand-orange/20 text-brand-orange hover:bg-brand-orange hover:text-black border border-brand-orange/40 text-xs font-bold px-3 py-1.5 rounded-lg transition-all">
+                + Add Plan
+              </button>
+            </div>
+            <div id="cmsPlansList" class="space-y-3">
+              <!-- Rendered via JS -->
+            </div>
+          </div>
+
+          <!-- Trainers CMS -->
+          <div class="bg-brand-card p-6 rounded-2xl border border-brand-border">
+            <div class="flex items-center justify-between mb-4">
+              <h3 class="text-base font-heading font-bold text-white uppercase flex items-center space-x-2">
+                <i data-lucide="user-check" class="w-4 h-4 text-brand-orange"></i>
+                <span>Trainer Profiles & Qualifications</span>
+              </h3>
+              <button onclick="openNewTrainerModal()" class="bg-brand-orange/20 text-brand-orange hover:bg-brand-orange hover:text-black border border-brand-orange/40 text-xs font-bold px-3 py-1.5 rounded-lg transition-all">
+                + Add Trainer
+              </button>
+            </div>
+            <div id="cmsTrainersList" class="space-y-3">
+              <!-- Rendered via JS -->
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= LEAD DETAIL INSPECTION MODAL ================= -->
+  <div id="leadDetailModal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm hidden flex items-center justify-center p-3 sm:p-6 overflow-y-auto">
+    <div class="bg-brand-charcoal border border-brand-border max-w-2xl w-full rounded-2xl shadow-2xl p-6 relative max-h-[90vh] overflow-y-auto custom-scrollbar my-auto">
+      <button onclick="closeLeadDetailModal()" class="absolute top-4 right-4 text-gray-400 hover:text-white p-1">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+
+      <div class="flex items-center space-x-3 mb-6">
+        <div id="modalPriorityBadge" class="px-3 py-1 rounded-full text-xs font-bold"></div>
+        <div>
+          <h3 class="text-xl font-heading font-black text-white" id="modalCustomerName">Customer Name</h3>
+          <p class="text-xs text-brand-muted" id="modalEnquiryDate">Captured on 12 Dec 2026</p>
+        </div>
+      </div>
+
+      <!-- Quick WhatsApp Launch Bar -->
+      <div class="p-4 bg-emerald-950/30 border border-emerald-800/40 rounded-xl mb-6">
+        <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+          <div>
+            <h4 class="text-xs font-bold text-emerald-400 uppercase tracking-wider flex items-center space-x-1.5">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span>Ready-to-Send WhatsApp Follow-up</span>
+            </h4>
+            <p class="text-xs text-gray-300 mt-1 italic" id="modalWhatsappPreview">"Hi..."</p>
+          </div>
+          <div class="flex items-center space-x-2 flex-shrink-0">
+            <button onclick="copyWhatsappText()" class="bg-brand-card hover:bg-brand-border text-white text-xs font-semibold px-3 py-2 rounded-lg border border-brand-border transition-colors">
+              Copy Text
+            </button>
+            <a id="modalWhatsappSendBtn" href="#" target="_blank" class="bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold px-4 py-2 rounded-lg transition-colors flex items-center space-x-1">
+              <span>Send via WA</span>
+              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lead Details Grid -->
+      <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 text-xs mb-6">
+        <div class="bg-brand-card p-3 rounded-xl border border-brand-border">
+          <p class="text-gray-400 font-semibold">Mobile Number</p>
+          <p class="text-white font-mono mt-0.5" id="modalMobile">-</p>
+        </div>
+        <div class="bg-brand-card p-3 rounded-xl border border-brand-border">
+          <p class="text-gray-400 font-semibold">WhatsApp Number</p>
+          <p class="text-white font-mono mt-0.5" id="modalWhatsappNumber">-</p>
+        </div>
+        <div class="bg-brand-card p-3 rounded-xl border border-brand-border">
+          <p class="text-gray-400 font-semibold">Age Group</p>
+          <p class="text-white mt-0.5" id="modalAgeGroup">-</p>
+        </div>
+        <div class="bg-brand-card p-3 rounded-xl border border-brand-border">
+          <p class="text-gray-400 font-semibold">Fitness Goal</p>
+          <p class="text-brand-orange font-bold mt-0.5" id="modalGoal">-</p>
+        </div>
+        <div class="bg-brand-card p-3 rounded-xl border border-brand-border">
+          <p class="text-gray-400 font-semibold">Interested Program</p>
+          <p class="text-white mt-0.5" id="modalProgram">-</p>
+        </div>
+        <div class="bg-brand-card p-3 rounded-xl border border-brand-border">
+          <p class="text-gray-400 font-semibold">Previous Experience</p>
+          <p class="text-white mt-0.5" id="modalExperience">-</p>
+        </div>
+        <div class="bg-brand-card p-3 rounded-xl border border-brand-border">
+          <p class="text-gray-400 font-semibold">Membership Plan</p>
+          <p class="text-white mt-0.5" id="modalPlan">-</p>
+        </div>
+        <div class="bg-brand-card p-3 rounded-xl border border-brand-border">
+          <p class="text-gray-400 font-semibold">Joining Date</p>
+          <p class="text-white mt-0.5" id="modalJoinDate">-</p>
+        </div>
+        <div class="bg-brand-card p-3 rounded-xl border border-brand-border">
+          <p class="text-gray-400 font-semibold">Workout Timing</p>
+          <p class="text-white mt-0.5" id="modalTiming">-</p>
+        </div>
+        <div class="bg-brand-card p-3 rounded-xl border border-brand-border">
+          <p class="text-gray-400 font-semibold">Personal Training?</p>
+          <p class="text-white font-semibold mt-0.5" id="modalPT">-</p>
+        </div>
+        <div class="bg-brand-card p-3 rounded-xl border border-brand-border sm:col-span-2">
+          <p class="text-gray-400 font-semibold">Preferred Gym Visit / Trial</p>
+          <p class="text-emerald-400 font-semibold mt-0.5" id="modalTrialDate">-</p>
+        </div>
+      </div>
+
+      <!-- AI 2-3 Line Summary -->
+      <div class="bg-brand-card p-4 rounded-xl border border-brand-border mb-6">
+        <h4 class="text-xs font-bold text-brand-orange uppercase tracking-wider mb-1.5 flex items-center space-x-1.5">
+          <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+          <span>FitMitra AI Conversation Summary</span>
+        </h4>
+        <p class="text-xs text-gray-300 leading-relaxed italic" id="modalAiSummary">
+          AI summary will be generated here...
+        </p>
+      </div>
+
+      <!-- Update Status Dropdown -->
+      <div class="flex items-center justify-between p-3 bg-brand-black rounded-xl border border-brand-border mb-6 text-xs">
+        <span class="text-gray-400 font-semibold">Update Lead Status:</span>
+        <select id="modalStatusSelect" onchange="updateLeadStatusFromModal()" class="bg-brand-charcoal border border-brand-border text-white px-3 py-1.5 rounded-lg focus:outline-none focus:border-brand-orange">
+          <option value="New">New</option>
+          <option value="Contacted">Contacted</option>
+          <option value="Gym Visit Scheduled">Gym Visit Scheduled</option>
+          <option value="Trial Session Completed">Trial Session Completed</option>
+          <option value="Membership Interested">Membership Interested</option>
+          <option value="Membership Confirmed">Membership Confirmed</option>
+          <option value="Not Interested">Not Interested</option>
+        </select>
+      </div>
+
+      <!-- Complete Chat Transcript -->
+      <div>
+        <h4 class="text-xs font-bold text-white uppercase tracking-wider mb-2 flex items-center space-x-1.5">
+          <i data-lucide="message-square" class="w-3.5 h-3.5 text-gray-400"></i>
+          <span>Full Conversation Transcript</span>
+        </h4>
+        <div id="modalChatHistory" class="bg-brand-black p-4 rounded-xl border border-brand-border space-y-2 text-xs max-h-48 overflow-y-auto custom-scrollbar">
+          <!-- Appended messages -->
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ================= JAVASCRIPT APPLICATION CORE ================= -->
+  <script>
+    // ================= 1. INITIAL SEED STATE =================
+    const defaultState = {
+      gymInfo: {
+        name: "FitMitra Fitness Hub",
+        address: "Plot 412, Road No. 36, Above Organic Hub, Jubilee Hills, Hyderabad, Telangana - 500033",
+        phone: "+91 98765 43210",
+        whatsapp: "919876543210",
+        timings: "Mon-Sat: 5:30 AM – 10:30 PM | Sun: 6:00 AM – 1:00 PM",
+        about: "FitMitra is built on one simple belief: fitness is not a seasonal habit, but a lifelong friendship with your own body. Located in Jubilee Hills, Hyderabad, our gym brings together world-class equipment, certified coaches, and a supportive atmosphere designed for both beginners and seasoned athletes."
+      },
+      facilities: [
+        "Heavy Strength & Powerlifting Arena",
+        "Panoramic Treadmill & Spin Deck",
+        "Functional HIIT & Turf Zone",
+        "Aero, Zumba & Yoga Studio",
+        "Deep Muscle Recovery & Steam Bath",
+        "Clean Lockers & Shower Suites",
+        "Juice & Post-Workout Nutrition Bar",
+        "Free Valet Parking (Road No. 36)"
+      ],
+      programs: [
+        {
+          id: "p1",
+          title: "Strength Training",
+          category: "Muscle & Resistance",
+          description: "Olympic lifting, power racks, progressive hypertrophy, and guided posture training.",
+          timings: "Daily: 5:30 AM - 10:30 PM",
+          img: "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=600&auto=format&fit=crop"
+        },
+        {
+          id: "p2",
+          title: "Weight Loss Programs",
+          category: "Fat Loss & Metabolic Conditioning",
+          description: "Targeted calorie-burn circuits, metabolic conditioning, and sustained fat-loss coaching.",
+          timings: "Morning & Evening Batches",
+          img: "https://images.unsplash.com/photo-1518310383802-640c2de311b2?q=80&w=600&auto=format&fit=crop"
+        },
+        {
+          id: "p3",
+          title: "Personal Training",
+          category: "1-on-1 Dedicated Mentorship",
+          description: "Tailored movement screening, direct biomechanical feedback, and accountability.",
+          timings: "Flexible Slots as per Coach",
+          img: "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&w=600&auto=format&fit=crop"
+        },
+        {
+          id: "p4",
+          title: "Cardio Training",
+          category: "Endurance & Stamina",
+          description: "Cross-trainers, assault bikes, rowing machines, and heart-rate zone conditioning.",
+          timings: "All Day Access",
+          img: "https://images.unsplash.com/photo-1538805060514-97d9cc17730c?q=80&w=600&auto=format&fit=crop"
+        },
+        {
+          id: "p5",
+          title: "Group Fitness",
+          category: "Zumba & Aerobics",
+          description: "High-energy group workouts, rhythmic Zumba, and collaborative weekend fitness challenges.",
+          timings: "Mon, Wed, Fri: 7:00 AM & 6:30 PM",
+          img: "https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=600&auto=format&fit=crop"
+        },
+        {
+          id: "p6",
+          title: "Yoga & Flexibility",
+          category: "Mobility & Core Stability",
+          description: "Vinyasa flow, deep tissue active stretching, posture alignment, and spine decompression.",
+          timings: "Tue, Thu, Sat: 6:00 AM & 5:00 PM",
+          img: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=600&auto=format&fit=crop"
+        },
+        {
+          id: "p7",
+          title: "Functional Training",
+          category: "HIIT & Kettlebells",
+          description: "Slam balls, battle ropes, plyometrics, and agility training for real-world athleticism.",
+          timings: "Daily: 6:30 AM & 7:00 PM",
+          img: "https://images.unsplash.com/photo-1517963879433-6ad2b056d712?q=80&w=600&auto=format&fit=crop"
+        },
+        {
+          id: "p8",
+          title: "Special Programs",
+          category: "Women, Senior & Beginners",
+          description: "Paced foundational mechanics, safe bone-density loading, and beginner confidence camps.",
+          timings: "Morning & Afternoon Slots",
+          img: "https://images.unsplash.com/photo-1574680096145-d05b474e2155?q=80&w=600&auto=format&fit=crop"
+        }
+      ],
+      plans: [
+        {
+          id: "pl1",
+          name: "Monthly Plan",
+          duration: "1 Month",
+          price: "₹3,500",
+          features: ["Full Gym & Cardio Floor Access", "General Trainer Guidance", "Locker & Shower Access", "1 Free Steam Session"],
+          popular: false
+        },
+        {
+          id: "pl2",
+          name: "Quarterly Plan",
+          duration: "3 Months",
+          price: "₹8,500",
+          features: ["Full Floor & Cardio Access", "Body Composition Analysis", "Locker & Shower Access", "Unlimited Steam Access", "1 Dietician Guidance Session"],
+          popular: false
+        },
+        {
+          id: "pl3",
+          name: "Half-Yearly Plan",
+          duration: "6 Months",
+          price: "₹14,999",
+          features: ["Full Access + All Group Classes", "Quarterly Goal Review", "2 Free Guest Day Passes", "Complimentary Locker", "Steam & Hydro Recovery"],
+          popular: true
+        },
+        {
+          id: "pl4",
+          name: "Annual Membership",
+          duration: "12 Months",
+          price: "₹24,000",
+          features: ["Full Access 365 Days", "Includes Zumba & Yoga", "4 Free 1-on-1 PT Sessions", "Freeze Membership for 30 Days", "FitMitra Welcome Gym Kit"],
+          popular: false
+        }
+      ],
+      trainers: [
+        {
+          id: "t1",
+          name: "Coach Vikram Reddy",
+          role: "Head Coach & Hypertrophy Specialist",
+          qualifications: "K11 Certified, CSCS, 9+ Years Experience",
+          specialty: "Powerlifting, Muscle Gain, Posture Correction",
+          img: "https://images.unsplash.com/photo-1567013127542-490d757e51fc?q=80&w=600&auto=format&fit=crop"
+        },
+        {
+          id: "t2",
+          name: "Coach Priya Sharma",
+          role: "Functional & Female Strength Mentor",
+          qualifications: "ACE Certified Fitness Trainer, Pre/Post Natal Certified",
+          specialty: "Fat Loss, HIIT, Women's Strength & Conditioning",
+          img: "https://images.unsplash.com/photo-1594381898411-846e7d193883?q=80&w=600&auto=format&fit=crop"
+        },
+        {
+          id: "t3",
+          name: "Coach Mohammed Zameer",
+          role: "Strength & Mobility Coach",
+          qualifications: "Gold Medalist Telangana State Powerlifting, FMS Level 2",
+          specialty: "Deadlift/Squat Biomechanics, Athletic Agility",
+          img: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=600&auto=format&fit=crop"
+        }
+      ],
+      leads: [
+        {
+          id: "lead-101",
+          customerName: "Ananya Varma",
+          mobile: "9849012345",
+          whatsapp: "9849012345",
+          ageGroup: "26-35",
+          goal: "Weight Loss",
+          program: "Weight Loss Programs",
+          experience: "Beginner",
+          membership: "Half-yearly (6 Months)",
+          joinDate: "This Monday",
+          timing: "Morning (6:30 AM)",
+          personalTraining: "Yes",
+          trialDate: "Tomorrow at 7:00 AM",
+          priority: "Hot",
+          date: "12 Dec 2026",
+          status: "Gym Visit Scheduled",
+          summary: "Customer works in HITEC City and seeks to lose 8 kgs. Very keen on morning personal training; requested trial session tomorrow morning.",
+          chatHistory: [
+            { sender: 'bot', text: "Namaste! Welcome to FitMitra, Jubilee Hills. What is your primary fitness goal?" },
+            { sender: 'user', text: "Looking for sustainable weight loss. I have sedentary office hours." },
+            { sender: 'bot', text: "Understood! Our Weight Loss & Functional Conditioning program will suit you well. Are you interested in 1-on-1 Personal Training?" },
+            { sender: 'user', text: "Yes, definitely personal training. When can I visit?" },
+            { sender: 'bot', text: "We'd love to welcome you for a free walkthrough tomorrow morning." }
+          ]
+        },
+        {
+          id: "lead-102",
+          customerName: "Siddharth Rao",
+          mobile: "9121234567",
+          whatsapp: "9121234567",
+          ageGroup: "18-25",
+          goal: "Muscle Gain",
+          program: "Strength Training",
+          experience: "Intermediate",
+          membership: "Annual",
+          joinDate: "Next Month",
+          timing: "Evening (7:00 PM)",
+          personalTraining: "No",
+          trialDate: "Not requested yet",
+          priority: "Warm",
+          date: "11 Dec 2026",
+          status: "Contacted",
+          summary: "Currently gymming at another local centre, comparing annual pricing and evening barbell rack availability in Jubilee Hills.",
+          chatHistory: [
+            { sender: 'bot', text: "Namaste! Welcome to FitMitra. How can we support your fitness journey?" },
+            { sender: 'user', text: "What is your annual membership fee? I am looking to build muscle." },
+            { sender: 'bot', text: "Our 12-Month Annual Membership is ₹24,000, including full floor access, classes, and 4 complimentary PT sessions." }
+          ]
+        },
+        {
+          id: "lead-103",
+          customerName: "K. Narsimha Murthy",
+          mobile: "9440198765",
+          whatsapp: "9440198765",
+          ageGroup: "45+",
+          goal: "General Fitness",
+          program: "Special Programs",
+          experience: "Beginner",
+          membership: "Quarterly",
+          joinDate: "Exploring",
+          timing: "Morning (6:00 AM)",
+          personalTraining: "Yes",
+          trialDate: "Sunday morning",
+          priority: "Warm",
+          date: "10 Dec 2026",
+          status: "New",
+          summary: "Senior citizen looking for light mobility, knee strengthening, and guided treadmill sessions under coach supervision.",
+          chatHistory: [
+            { sender: 'bot', text: "Namaste! Welcome to FitMitra. What fitness goals would you like to achieve?" },
+            { sender: 'user', text: "I have slight joint stiffness. Can you help seniors?" },
+            { sender: 'bot', text: "Your safety is important to us. Please consult a healthcare professional first. Our certified trainers can guide safe, low-impact mobility training." }
+          ]
+        }
+      ]
+    };
+
+    // Load from LocalStorage or Fallback
+    function loadState() {
+      const saved = localStorage.getItem("fitmitra_app_state");
+      if (saved) {
+        try { return JSON.parse(saved); } catch (e) { return defaultState; }
+      }
+      return defaultState;
+    }
+
+    function saveState() {
+      localStorage.setItem("fitmitra_app_state", JSON.stringify(appState));
+    }
+
+    let appState = loadState();
+
+    // ================= 2. PUBLIC SITE RENDERING =================
+    function renderPublicSite() {
+      // 1. Gym General Info
+      document.getElementById("gymAddressDisplay").textContent = appState.gymInfo.address;
+      document.getElementById("gymPhoneDisplay").textContent = appState.gymInfo.phone;
+      document.getElementById("gymTimingsDisplay").innerHTML = appState.gymInfo.timings.replace(" | ", "<br/>");
+      document.getElementById("timingPill").textContent = appState.gymInfo.timings;
+      document.getElementById("aboutText").textContent = appState.gymInfo.about;
+
+      // WhatsApp Links
+      const waUrl = `https://wa.me/${appState.gymInfo.whatsapp}?text=${encodeURIComponent("Hi FitMitra team, I would like to enquire about membership and gym timings at Jubilee Hills.")}`;
+      document.getElementById("heroWhatsappBtn").href = waUrl;
+      document.getElementById("floatingWhatsappBtn").href = waUrl;
+      document.getElementById("contactWhatsappBtn").href = waUrl;
+      document.getElementById("contactCallBtn").href = `tel:${appState.gymInfo.phone.replace(/[^0-9+]/g, '')}`;
+
+      // 2. Facilities
+      const facContainer = document.getElementById("facilitiesPillsContainer");
+      facContainer.innerHTML = appState.facilities.map(f => `
+        <div class="inline-flex items-center space-x-2 bg-brand-card border border-brand-border px-4 py-2 rounded-xl text-xs font-semibold text-gray-200">
+          <i data-lucide="check" class="w-3.5 h-3.5 text-brand-orange"></i>
+          <span>${f}</span>
+        </div>
+      `).join("");
+
+      // 3. Programs
+      const progContainer = document.getElementById("programsContainer");
+      progContainer.innerHTML = appState.programs.map(p => `
+        <div class="bg-brand-card rounded-2xl overflow-hidden border border-brand-border flex flex-col group hover:border-brand-orange/50 transition-all duration-300">
+          <div class="relative h-48 overflow-hidden">
+            <img src="${p.img}" alt="${p.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-brand-card via-transparent to-transparent"></div>
+            <span class="absolute top-3 right-3 bg-brand-black/80 backdrop-blur-md text-brand-orange border border-brand-border text-[10px] uppercase font-bold px-2.5 py-1 rounded-full">
+              ${p.category}
+            </span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-heading font-bold text-xl text-white mb-2">${p.title}</h3>
+              <p class="text-xs text-gray-400 leading-relaxed mb-4">${p.description}</p>
+            </div>
+            <div>
+              <div class="flex items-center text-[11px] text-brand-orange font-medium mb-4">
+                <i data-lucide="clock" class="w-3.5 h-3.5 mr-1.5"></i>
+                <span>${p.timings}</span>
+              </div>
+              <button onclick="startProgramEnquiry('${p.title}')" class="w-full bg-brand-charcoal hover:bg-brand-orange hover:text-black text-white text-xs font-bold py-2.5 rounded-xl border border-brand-border transition-colors flex items-center justify-center space-x-1.5">
+                <span>Enquire Program</span>
+                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      `).join("");
+
+      // 4. Trainers
+      const trainersContainer = document.getElementById("trainersContainer");
+      trainersContainer.innerHTML = appState.trainers.map(t => `
+        <div class="bg-brand-card rounded-2xl overflow-hidden border border-brand-border group hover:border-brand-orange/40 transition-all">
+          <div class="h-64 overflow-hidden relative">
+            <img src="${t.img}" alt="${t.name}" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-brand-card via-transparent to-transparent"></div>
+          </div>
+          <div class="p-6">
+            <span class="text-xs font-bold uppercase text-brand-orange tracking-wider">${t.role}</span>
+            <h3 class="text-xl font-heading font-bold text-white mt-1 mb-2">${t.name}</h3>
+            
+            <div class="p-3 bg-brand-black/60 rounded-xl border border-brand-border/60 mb-4 text-xs space-y-1">
+              <p class="text-gray-300"><strong class="text-white">Credentials:</strong> ${t.qualifications}</p>
+              <p class="text-gray-300"><strong class="text-white">Focus:</strong> ${t.specialty}</p>
+            </div>
+
+            <button onclick="startTrainerEnquiry('${t.name}')" class="w-full bg-brand-orange/10 hover:bg-brand-orange text-brand-orange hover:text-black border border-brand-orange/30 text-xs font-bold py-2.5 rounded-xl transition-all">
+              Consult with ${t.name.split(' ')[1] || t.name}
+            </button>
+          </div>
+        </div>
+      `).join("");
+
+      // 5. Pricing
+      const pricingContainer = document.getElementById("pricingContainer");
+      pricingContainer.innerHTML = appState.plans.map(plan => `
+        <div class="relative bg-brand-card rounded-2xl p-6 border ${plan.popular ? 'border-brand-orange shadow-2xl shadow-brand-orange/10' : 'border-brand-border'} flex flex-col justify-between">
+          ${plan.popular ? '<span class="absolute -top-3 left-1/2 transform -translate-x-1/2 bg-brand-orange text-black text-[10px] font-heading font-black uppercase px-3 py-0.5 rounded-full tracking-widest">Most Popular</span>' : ''}
+          <div>
+            <div class="mb-4">
+              <h3 class="font-heading font-bold text-lg text-white">${plan.name}</h3>
+              <p class="text-xs text-brand-muted">${plan.duration}</p>
+            </div>
+            <div class="mb-6">
+              <span class="text-3xl font-heading font-black text-white">${plan.price}</span>
+              <span class="text-xs text-gray-400">/ net</span>
+            </div>
+            <ul class="space-y-2.5 text-xs text-gray-300 mb-8">
+              ${plan.features.map(feat => `
+                <li class="flex items-center space-x-2">
+                  <i data-lucide="check-circle" class="w-4 h-4 text-brand-orange flex-shrink-0"></i>
+                  <span>${feat}</span>
+                </li>
+              `).join('')}
+            </ul>
+          </div>
+          <button onclick="startPlanEnquiry('${plan.name}')" class="w-full ${plan.popular ? 'bg-brand-orange hover:bg-brand-orangeHover text-black' : 'bg-brand-charcoal hover:bg-brand-border text-white border border-brand-border'} font-heading font-bold py-3 rounded-xl text-xs uppercase tracking-wider transition-colors">
+            Select ${plan.name}
+          </button>
+        </div>
+      `).join("");
+
+      lucide.createIcons();
+    }
+
+    // ================= 3. FITMITRA AI CHAT ASSISTANT STATE MACHINE =================
+    let chatConversation = [];
+    let currentStep = 0;
+    let userLeadData = {
+      customerName: "",
+      mobile: "",
+      whatsapp: "",
+      ageGroup: "",
+      goal: "",
+      program: "",
+      experience: "",
+      membership: "",
+      joinDate: "",
+      timing: "",
+      personalTraining: "",
+      trialDate: ""
+    };
+
+    const CONVERSATION_STEPS = [
+      {
+        key: "greet",
+        botPrompt: "Namaste! Welcome to FitMitra, Jubilee Hills. I am your FitMitra Assistant. What is your primary fitness goal?",
+        options: ["Weight Loss", "Muscle Gain", "General Fitness", "Strength", "Flexibility"]
+      },
+      {
+        key: "goal",
+        botPrompt: "Great goal! To recommend the right workout environment, do you have any previous gym experience?",
+        options: ["Beginner (First time in gym)", "Intermediate (Know the basics)", "Experienced (Regular lifter)"]
+      },
+      {
+        key: "experience",
+        botPrompt: "Got it! Which of our fitness programs are you most interested in?",
+        options: ["Strength Training", "Weight Loss Programs", "Personal Training", "Cardio Training", "Functional Training", "Group / Zumba"]
+      },
+      {
+        key: "program",
+        botPrompt: "Excellent choice. Would you be interested in having a 1-on-1 Personal Trainer for customized coaching?",
+        options: ["Yes, Personal Training", "No, Regular Membership is fine", "Undecided, need guidance"]
+      },
+      {
+        key: "personalTraining",
+        botPrompt: "Understood. What workout timing works best for your schedule in Hyderabad?",
+        options: ["Morning (5:30 AM - 9:00 AM)", "Afternoon (12:00 PM - 4:00 PM)", "Evening (5:00 PM - 10:00 PM)"]
+      },
+      {
+        key: "timing",
+        botPrompt: "Noted! What membership duration are you planning for?",
+        options: ["Monthly (1 Month)", "Quarterly (3 Months)", "Half-yearly (6 Months)", "Annual (12 Months)"]
+      },
+      {
+        key: "membership",
+        botPrompt: "Would you like to book a free gym visit or trial walkthrough at our Jubilee Hills centre?",
+        options: ["Yes, tomorrow morning", "Yes, this weekend", "Just browsing plans"]
+      },
+      {
+        key: "trialDate",
+        botPrompt: "May I know your good name please?",
+        options: []
+      },
+      {
+        key: "customerName",
+        botPrompt: "Nice to meet you! Please share your 10-digit mobile number so our gym team can confirm your details and timings.",
+        options: []
+      },
+      {
+        key: "mobile",
+        botPrompt: "Is your WhatsApp number the same as this mobile number?",
+        options: ["Yes, same WhatsApp", "Different WhatsApp number"]
+      },
+      {
+        key: "whatsappSame",
+        botPrompt: "When are you planning to start or join FitMitra?",
+        options: ["Immediately (This week)", "Next week", "Next month", "Just exploring"]
+      }
+    ];
+
+    function toggleAssistant(show) {
+      const modal = document.getElementById("assistantModal");
+      if (show) {
+        modal.classList.remove("hidden");
+        if (chatConversation.length === 0) {
+          initChat();
+        }
+      } else {
+        modal.classList.add("hidden");
+      }
+    }
+
+    function initChat() {
+      chatConversation = [];
+      currentStep = 0;
+      userLeadData = {
+        customerName: "",
+        mobile: "",
+        whatsapp: "",
+        ageGroup: "25-35",
+        goal: "",
+        program: "",
+        experience: "",
+        membership: "",
+        joinDate: "",
+        timing: "",
+        personalTraining: "",
+        trialDate: ""
+      };
+      document.getElementById("chatMessages").innerHTML = "";
+      triggerBotStep();
+    }
+
+    function resetChat() {
+      initChat();
+    }
+
+    function appendMessage(sender, text) {
+      chatConversation.push({ sender, text });
+      const container = document.getElementById("chatMessages");
+      const isBot = sender === "bot";
+
+      const msgEl = document.createElement("div");
+      msgEl.className = `flex ${isBot ? 'justify-start' : 'justify-end'} items-start space-x-2`;
+
+      if (isBot) {
+        msgEl.innerHTML = `
+          <div class="w-7 h-7 rounded-lg bg-brand-orange text-black flex items-center justify-center font-bold text-xs flex-shrink-0 mt-1">FM</div>
+          <div class="max-w-[85%] bg-brand-card border border-brand-border p-3.5 rounded-2xl rounded-tl-sm text-xs text-gray-200 leading-relaxed shadow-sm">
+            ${text}
+          </div>
+        `;
+      } else {
+        msgEl.innerHTML = `
+          <div class="max-w-[85%] bg-brand-orange text-black font-medium p-3.5 rounded-2xl rounded-tr-sm text-xs leading-relaxed shadow-md">
+            ${text}
+          </div>
+        `;
+      }
+
+      container.appendChild(msgEl);
+      container.scrollTop = container.scrollHeight;
+    }
+
+    function renderQuickOptions(options) {
+      const container = document.getElementById("quickOptionsContainer");
+      if (!options || options.length === 0) {
+        container.innerHTML = `<span class="text-[11px] text-gray-500 py-1">Type your response below...</span>`;
+        return;
+      }
+
+      container.innerHTML = options.map(opt => `
+        <button onclick="handleOptionSelect('${opt.replace(/'/g, "\\'")}')" class="bg-brand-charcoal hover:bg-brand-orange hover:text-black border border-brand-border text-gray-300 text-xs px-3 py-1.5 rounded-full transition-all">
+          ${opt}
+        </button>
+      `).join("");
+    }
+
+    function triggerBotStep() {
+      if (currentStep < CONVERSATION_STEPS.length) {
+        const step = CONVERSATION_STEPS[currentStep];
+        appendMessage("bot", step.botPrompt);
+        renderQuickOptions(step.options);
+      } else {
+        finalizeLeadCapture();
+      }
+    }
+
+    function handleOptionSelect(value) {
+      appendMessage("user", value);
+      processUserInput(value);
+    }
+
+    function sendUserMessage() {
+      const input = document.getElementById("chatInput");
+      const text = input.value.trim();
+      if (!text) return;
+      input.value = "";
+      appendMessage("user", text);
+      processUserInput(text);
+    }
+
+    function processUserInput(text) {
+      // Check for safety & medical trigger keywords
+      const lower = text.toLowerCase();
+      if (lower.includes("pregnant") || lower.includes("injury") || lower.includes("slip disc") || lower.includes("heart condition") || lower.includes("bp") || lower.includes("medical")) {
+        setTimeout(() => {
+          appendMessage("bot", "Your safety is important to us. Please consult a qualified healthcare professional before starting an exercise program. Our gym team can help you understand the available training options.");
+        }, 500);
+      }
+
+      // If user asks about unconfigured discounts or unconfirmed offers
+      if (lower.includes("discount") || lower.includes("bargain") || lower.includes("offer price") || lower.includes("free supplement")) {
+        setTimeout(() => {
+          appendMessage("bot", "Our gym team will contact you shortly to assist with the details.");
+        }, 800);
+      }
+
+      // Step Mapping
+      const stepKey = CONVERSATION_STEPS[currentStep] ? CONVERSATION_STEPS[currentStep].key : null;
+
+      if (stepKey === "greet") {
+        userLeadData.goal = text;
+      } else if (stepKey === "goal") {
+        userLeadData.experience = text;
+      } else if (stepKey === "experience") {
+        userLeadData.program = text;
+      } else if (stepKey === "program") {
+        userLeadData.personalTraining = text.includes("Yes") ? "Yes" : (text.includes("No") ? "No" : "Undecided");
+      } else if (stepKey === "personalTraining") {
+        userLeadData.timing = text;
+      } else if (stepKey === "timing") {
+        userLeadData.membership = text;
+      } else if (stepKey === "membership") {
+        userLeadData.trialDate = text;
+      } else if (stepKey === "trialDate") {
+        userLeadData.customerName = text;
+      } else if (stepKey === "customerName") {
+        // Validate Indian phone number (10 digits)
+        const digits = text.replace(/\D/g, "");
+        if (digits.length >= 10) {
+          userLeadData.mobile = digits.slice(-10);
+          userLeadData.whatsapp = userLeadData.mobile;
+        } else {
+          userLeadData.mobile = text;
+          userLeadData.whatsapp = text;
+        }
+      } else if (stepKey === "mobile") {
+        if (text.toLowerCase().includes("different")) {
+          userLeadData.whatsapp = "";
+        }
+      } else if (stepKey === "whatsappSame") {
+        userLeadData.joinDate = text;
+      }
+
+      currentStep++;
+      setTimeout(() => {
+        triggerBotStep();
+      }, 400);
+    }
+
+    function finalizeLeadCapture() {
+      // Determine Lead Priority
+      let priority = "Cold";
+      const goalStr = (userLeadData.goal + " " + userLeadData.membership + " " + userLeadData.trialDate + " " + userLeadData.joinDate).toLowerCase();
+      
+      if (goalStr.includes("tomorrow") || goalStr.includes("this week") || goalStr.includes("immediately") || userLeadData.personalTraining === "Yes" || goalStr.includes("annual") || goalStr.includes("half-yearly")) {
+        priority = "Hot";
+      } else if (goalStr.includes("next month") || goalStr.includes("weekend") || goalStr.includes("quarterly") || goalStr.includes("monthly")) {
+        priority = "Warm";
+      }
+
+      // Generate 2-3 line AI summary
+      const aiSummary = `${userLeadData.customerName || 'Customer'} is looking for ${userLeadData.goal || 'fitness training'} with ${userLeadData.experience || 'beginner'} background. Interested in ${userLeadData.program || 'gym workouts'} for ${userLeadData.membership || 'quarterly plan'} (${userLeadData.timing || 'flexible hours'}). Prefers gym visit: ${userLeadData.trialDate || 'Pending'}.`;
+
+      const newLead = {
+        id: "lead-" + Date.now(),
+        customerName: userLeadData.customerName || "Website Visitor",
+        mobile: userLeadData.mobile || "Not provided",
+        whatsapp: userLeadData.whatsapp || userLeadData.mobile || "Not provided",
+        ageGroup: userLeadData.ageGroup || "20-35",
+        goal: userLeadData.goal || "General Fitness",
+        program: userLeadData.program || "Strength Training",
+        experience: userLeadData.experience || "Beginner",
+        membership: userLeadData.membership || "Quarterly",
+        joinDate: userLeadData.joinDate || "Exploring",
+        timing: userLeadData.timing || "Morning",
+        personalTraining: userLeadData.personalTraining || "No",
+        trialDate: userLeadData.trialDate || "Upon callback",
+        priority: priority,
+        date: new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }),
+        status: "New",
+        summary: aiSummary,
+        chatHistory: [...chatConversation]
+      };
+
+      appState.leads.unshift(newLead);
+      saveState();
+
+      // Bot completion message
+      appendMessage("bot", `Dhanyavaad ${userLeadData.customerName || ''}! Your enquiry has been received at our Jubilee Hills centre. Our head coach will connect with you via WhatsApp/call shortly to arrange your walkthrough.`);
+      renderQuickOptions([]);
+      renderAdminLeadsTable();
+    }
+
+    // Public Button Helpers
+    function startTrialEnquiry() {
+      toggleAssistant(true);
+    }
+    function startProgramEnquiry(progName) {
+      toggleAssistant(true);
+      setTimeout(() => {
+        appendMessage("user", `I am interested in the ${progName} program.`);
+        userLeadData.program = progName;
+      }, 500);
+    }
+    function startTrainerEnquiry(trainerName) {
+      toggleAssistant(true);
+      setTimeout(() => {
+        appendMessage("user", `I would like to train under ${trainerName} for Personal Training.`);
+        userLeadData.personalTraining = "Yes";
+      }, 500);
+    }
+    function startPlanEnquiry(planName) {
+      toggleAssistant(true);
+      setTimeout(() => {
+        appendMessage("user", `I would like to know more about the ${planName}.`);
+        userLeadData.membership = planName;
+      }, 500);
+    }
+
+    // ================= 4. ADMIN DASHBOARD & CRM =================
+    let isAdminAuthenticated = false;
+    let selectedLeadId = null;
+
+    function toggleAdminModal(show) {
+      const modal = document.getElementById("adminModal");
+      if (show) {
+        modal.classList.remove("hidden");
+        if (isAdminAuthenticated) {
+          showAdminDashboardView();
+        } else {
+          document.getElementById("adminLoginForm").classList.remove("hidden");
+          document.getElementById("adminDashboard").classList.add("hidden");
+        }
+      } else {
+        modal.classList.add("hidden");
+      }
+    }
+
+    function handleAdminLogin() {
+      const u = document.getElementById("adminUsername").value.trim();
+      const p = document.getElementById("adminPassword").value.trim();
+
+      if (u === "admin" && p === "fitmitra2026") {
+        isAdminAuthenticated = true;
+        document.getElementById("loginError").classList.add("hidden");
+        showAdminDashboardView();
+      } else {
+        document.getElementById("loginError").classList.remove("hidden");
+      }
+    }
+
+    function handleAdminLogout() {
+      isAdminAuthenticated = false;
+      document.getElementById("adminLoginForm").classList.remove("hidden");
+      document.getElementById("adminDashboard").classList.add("hidden");
+    }
+
+    function showAdminDashboardView() {
+      document.getElementById("adminLoginForm").classList.add("hidden");
+      document.getElementById("adminDashboard").classList.remove("hidden");
+      renderAdminStats();
+      renderAdminLeadsTable();
+      populateCmsFields();
+      lucide.createIcons();
+    }
+
+    function switchAdminTab(tab) {
+      const tabLeads = document.getElementById("adminTabLeads");
+      const tabContent = document.getElementById("adminTabContent");
+      const btnLeads = document.getElementById("tabBtnLeads");
+      const btnContent = document.getElementById("tabBtnContent");
+
+      if (tab === "leads") {
+        tabLeads.classList.remove("hidden");
+        tabContent.classList.add("hidden");
+        btnLeads.className = "px-4 py-2 rounded-lg font-semibold bg-brand-orange text-black";
+        btnContent.className = "px-4 py-2 rounded-lg font-semibold text-gray-300 hover:text-white";
+        renderAdminLeadsTable();
+      } else {
+        tabLeads.classList.add("hidden");
+        tabContent.classList.remove("hidden");
+        btnContent.className = "px-4 py-2 rounded-lg font-semibold bg-brand-orange text-black";
+        btnLeads.className = "px-4 py-2 rounded-lg font-semibold text-gray-300 hover:text-white";
+        populateCmsFields();
+      }
+      lucide.createIcons();
+    }
+
+    function renderAdminStats() {
+      const leads = appState.leads;
+      document.getElementById("totalLeadsCount").textContent = leads.length;
+      document.getElementById("statTotalLeads").textContent = leads.length;
+      document.getElementById("statHotLeads").textContent = leads.filter(l => l.priority === "Hot").length;
+      document.getElementById("statWarmLeads").textContent = leads.filter(l => l.priority === "Warm").length;
+      document.getElementById("statColdLeads").textContent = leads.filter(l => l.priority === "Cold").length;
+      document.getElementById("statMembershipLeads").textContent = leads.filter(l => l.membership && !l.membership.includes("Undecided")).length;
+      document.getElementById("statPTLeads").textContent = leads.filter(l => l.personalTraining === "Yes").length;
+      document.getElementById("statVisitRequests").textContent = leads.filter(l => l.trialDate && !l.trialDate.includes("browsing")).length;
+      document.getElementById("statConfirmedLeads").textContent = leads.filter(l => l.status === "Membership Confirmed").length;
+    }
+
+    function renderAdminLeadsTable() {
+      renderAdminStats();
+      const q = (document.getElementById("leadSearchInput").value || "").toLowerCase();
+      const pFilter = document.getElementById("priorityFilter").value;
+      const sFilter = document.getElementById("statusFilter").value;
+
+      const filtered = appState.leads.filter(l => {
+        const matchesQ = l.customerName.toLowerCase().includes(q) || l.mobile.includes(q) || l.goal.toLowerCase().includes(q);
+        const matchesP = pFilter === "ALL" || l.priority === pFilter;
+        const matchesS = sFilter === "ALL" || l.status === sFilter;
+        return matchesQ && matchesP && matchesS;
+      });
+
+      const tbody = document.getElementById("leadsTableBody");
+      if (filtered.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="11" class="text-center py-8 text-gray-400">No leads match the filter criteria.</td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = filtered.map(lead => {
+        let badgeColor = "bg-gray-800 text-gray-300";
+        if (lead.priority === "Hot") badgeColor = "bg-red-950 text-red-400 border border-red-800/40";
+        if (lead.priority === "Warm") badgeColor = "bg-amber-950 text-amber-400 border border-amber-800/40";
+        if (lead.priority === "Cold") badgeColor = "bg-blue-950 text-blue-400 border border-blue-800/40";
+
+        return `
+          <tr class="hover:bg-brand-charcoal/60 transition-colors cursor-pointer" onclick="openLeadDetail('${lead.id}')">
+            <td class="p-3.5 font-bold text-white">${lead.customerName}</td>
+            <td class="p-3.5 font-mono text-gray-300">${lead.mobile}</td>
+            <td class="p-3.5 text-brand-orange font-semibold">${lead.goal}</td>
+            <td class="p-3.5 text-gray-300">${lead.program}</td>
+            <td class="p-3.5 text-gray-400">${lead.membership}</td>
+            <td class="p-3.5 text-gray-400">${lead.joinDate}</td>
+            <td class="p-3.5 text-gray-400">${lead.timing}</td>
+            <td class="p-3.5">
+              <span class="px-2.5 py-1 rounded-full text-[10px] font-bold ${badgeColor}">
+                ${lead.priority}
+              </span>
+            </td>
+            <td class="p-3.5 text-gray-400 whitespace-nowrap">${lead.date}</td>
+            <td class="p-3.5">
+              <span class="px-2.5 py-1 rounded-full text-[10px] font-medium bg-brand-black border border-brand-border text-gray-200">
+                ${lead.status}
+              </span>
+            </td>
+            <td class="p-3.5 text-right space-x-2" onclick="event.stopPropagation()">
+              <button onclick="openLeadDetail('${lead.id}')" class="text-brand-orange hover:underline font-semibold">View</button>
+              <button onclick="quickDeleteLead('${lead.id}')" class="text-red-400 hover:text-red-300 font-semibold ml-2">Delete</button>
+            </td>
+          </tr>
+        `;
+      }).join("");
+
+      lucide.createIcons();
+    }
+
+    function openLeadDetail(leadId) {
+      const lead = appState.leads.find(l => l.id === leadId);
+      if (!lead) return;
+      selectedLeadId = lead.id;
+
+      document.getElementById("modalCustomerName").textContent = lead.customerName;
+      document.getElementById("modalEnquiryDate").textContent = `Captured on ${lead.date} | Lead ID: ${lead.id}`;
+      document.getElementById("modalMobile").textContent = lead.mobile;
+      document.getElementById("modalWhatsappNumber").textContent = lead.whatsapp || lead.mobile;
+      document.getElementById("modalAgeGroup").textContent = lead.ageGroup || "Not specified";
+      document.getElementById("modalGoal").textContent = lead.goal;
+      document.getElementById("modalProgram").textContent = lead.program;
+      document.getElementById("modalExperience").textContent = lead.experience;
+      document.getElementById("modalPlan").textContent = lead.membership;
+      document.getElementById("modalJoinDate").textContent = lead.joinDate;
+      document.getElementById("modalTiming").textContent = lead.timing;
+      document.getElementById("modalPT").textContent = lead.personalTraining;
+      document.getElementById("modalTrialDate").textContent = lead.trialDate;
+      document.getElementById("modalAiSummary").textContent = lead.summary || "No AI summary available.";
+      document.getElementById("modalStatusSelect").value = lead.status;
+
+      // Priority Badge
+      const pBadge = document.getElementById("modalPriorityBadge");
+      pBadge.textContent = `${lead.priority} LEAD`;
+      if (lead.priority === "Hot") pBadge.className = "px-3 py-1 rounded-full text-xs font-bold bg-red-950 text-red-400 border border-red-800";
+      else if (lead.priority === "Warm") pBadge.className = "px-3 py-1 rounded-full text-xs font-bold bg-amber-950 text-amber-400 border border-amber-800";
+      else pBadge.className = "px-3 py-1 rounded-full text-xs font-bold bg-blue-950 text-blue-400 border border-blue-800";
+
+      // Ready-to-copy WhatsApp message
+      const waMsg = `Hi ${lead.customerName}! Thank you for your interest in ${appState.gymInfo.name}. We received your enquiry regarding ${lead.goal}. Our team would love to help you explore our membership plans and training programs. Would you like to schedule a gym visit? Looking forward to seeing you! - FitMitra Jubilee Hills`;
+      document.getElementById("modalWhatsappPreview").textContent = `"${waMsg}"`;
+      
+      const cleanWa = (lead.whatsapp || lead.mobile).replace(/\D/g, "");
+      const waSendUrl = `https://api.whatsapp.com/send?phone=91${cleanWa.slice(-10)}&text=${encodeURIComponent(waMsg)}`;
+      document.getElementById("modalWhatsappSendBtn").href = waSendUrl;
+
+      // Chat Transcript
+      const chatBox = document.getElementById("modalChatHistory");
+      if (lead.chatHistory && lead.chatHistory.length > 0) {
+        chatBox.innerHTML = lead.chatHistory.map(m => `
+          <div class="p-2 rounded-lg ${m.sender === 'bot' ? 'bg-brand-card text-gray-300' : 'bg-brand-orange/20 text-white font-medium'}">
+            <span class="font-bold text-[10px] uppercase ${m.sender === 'bot' ? 'text-brand-orange' : 'text-gray-400'}">${m.sender === 'bot' ? 'FitMitra Bot' : lead.customerName}:</span>
+            <p class="mt-0.5">${m.text}</p>
+          </div>
+        `).join("");
+      } else {
+        chatBox.innerHTML = `<p class="text-gray-500 italic">No message transcript found for this lead.</p>`;
+      }
+
+      document.getElementById("leadDetailModal").classList.remove("hidden");
+      lucide.createIcons();
+    }
+
+    function closeLeadDetailModal() {
+      document.getElementById("leadDetailModal").classList.add("hidden");
+    }
+
+    function copyWhatsappText() {
+      const text = document.getElementById("modalWhatsappPreview").textContent.replace(/^"|"$/g, '');
+      navigator.clipboard.writeText(text).then(() => {
+        alert("WhatsApp message copied to clipboard!");
+      });
+    }
+
+    function updateLeadStatusFromModal() {
+      if (!selectedLeadId) return;
+      const newStatus = document.getElementById("modalStatusSelect").value;
+      const lead = appState.leads.find(l => l.id === selectedLeadId);
+      if (lead) {
+        lead.status = newStatus;
+        saveState();
+        renderAdminLeadsTable();
+      }
+    }
+
+    function quickDeleteLead(id) {
+      if (confirm("Are you sure you want to delete this enquiry?")) {
+        appState.leads = appState.leads.filter(l => l.id !== id);
+        saveState();
+        renderAdminLeadsTable();
+      }
+    }
+
+    // ================= 5. ADMIN CMS ACTIONS =================
+    function populateCmsFields() {
+      document.getElementById("cmsGymName").value = appState.gymInfo.name;
+      document.getElementById("cmsGymPhone").value = appState.gymInfo.phone;
+      document.getElementById("cmsGymWhatsapp").value = appState.gymInfo.whatsapp;
+      document.getElementById("cmsGymAddress").value = appState.gymInfo.address;
+      document.getElementById("cmsGymTimings").value = appState.gymInfo.timings;
+
+      // Render Programs CMS
+      const progList = document.getElementById("cmsProgramsList");
+      progList.innerHTML = appState.programs.map((p, idx) => `
+        <div class="flex items-center justify-between p-3 bg-brand-charcoal rounded-xl border border-brand-border text-xs">
+          <div>
+            <span class="font-bold text-white text-sm">${p.title}</span>
+            <span class="text-brand-orange ml-2">(${p.category})</span>
+            <p class="text-gray-400 mt-0.5">${p.description}</p>
+          </div>
+          <div class="flex items-center space-x-2">
+            <button onclick="deleteProgram('${p.id}')" class="text-red-400 hover:text-red-300 p-1.5 rounded-lg border border-red-900/30">Delete</button>
+          </div>
+        </div>
+      `).join("");
+
+      // Render Plans CMS
+      const plansList = document.getElementById("cmsPlansList");
+      plansList.innerHTML = appState.plans.map((pl, idx) => `
+        <div class="flex items-center justify-between p-3 bg-brand-charcoal rounded-xl border border-brand-border text-xs">
+          <div>
+            <span class="font-bold text-white text-sm">${pl.name}</span>
+            <span class="text-brand-orange ml-2">${pl.price}</span>
+            <span class="text-gray-400 ml-2">(${pl.duration})</span>
+          </div>
+          <div class="flex items-center space-x-2">
+            <button onclick="deletePlan('${pl.id}')" class="text-red-400 hover:text-red-300 p-1.5 rounded-lg border border-red-900/30">Delete</button>
+          </div>
+        </div>
+      `).join("");
+
+      // Render Trainers CMS
+      const trList = document.getElementById("cmsTrainersList");
+      trList.innerHTML = appState.trainers.map(t => `
+        <div class="flex items-center justify-between p-3 bg-brand-charcoal rounded-xl border border-brand-border text-xs">
+          <div>
+            <span class="font-bold text-white text-sm">${t.name}</span>
+            <span class="text-brand-orange ml-2">${t.role}</span>
+            <p class="text-gray-400 mt-0.5">${t.qualifications}</p>
+          </div>
+          <div class="flex items-center space-x-2">
+            <button onclick="deleteTrainer('${t.id}')" class="text-red-400 hover:text-red-300 p-1.5 rounded-lg border border-red-900/30">Delete</button>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function saveGymGeneralInfo() {
+      appState.gymInfo.name = document.getElementById("cmsGymName").value.trim();
+      appState.gymInfo.phone = document.getElementById("cmsGymPhone").value.trim();
+      appState.gymInfo.whatsapp = document.getElementById("cmsGymWhatsapp").value.trim();
+      appState.gymInfo.address = document.getElementById("cmsGymAddress").value.trim();
+      appState.gymInfo.timings = document.getElementById("cmsGymTimings").value.trim();
+
+      saveState();
+      renderPublicSite();
+      alert("Center details updated successfully! Changes are live on the public page.");
+    }
+
+    function openNewProgramModal() {
+      const title = prompt("Enter Fitness Program Name (e.g., Kettlebell Mastery):");
+      if (!title) return;
+      const category = prompt("Enter Category (e.g., Functional Fitness):", "Cardio & Core");
+      const description = prompt("Enter Description:", "High-intensity endurance conditioning session.");
+      const timings = prompt("Available Timings:", "Daily 6:30 AM & 6:00 PM");
+
+      appState.programs.push({
+        id: "p-" + Date.now(),
+        title,
+        category: category || "General",
+        description: description || "Guided workout session.",
+        timings: timings || "Daily Batches",
+        img: "https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=600&auto=format&fit=crop"
+      });
+
+      saveState();
+      renderPublicSite();
+      populateCmsFields();
+    }
+
+    function deleteProgram(id) {
+      if (confirm("Delete this fitness program?")) {
+        appState.programs = appState.programs.filter(p => p.id !== id);
+        saveState();
+        renderPublicSite();
+        populateCmsFields();
+      }
+    }
+
+    function openNewPlanModal() {
+      const name = prompt("Plan Name (e.g., Student Semester Pass):");
+      if (!name) return;
+      const duration = prompt("Duration:", "3 Months");
+      const price = prompt("Price (e.g., ₹6,999):", "₹6,999");
+
+      appState.plans.push({
+        id: "pl-" + Date.now(),
+        name,
+        duration: duration || "Custom",
+        price: price || "Contact Team",
+        features: ["Floor access", "Locker facility", "General assistance"],
+        popular: false
+      });
+
+      saveState();
+      renderPublicSite();
+      populateCmsFields();
+    }
+
+    function deletePlan(id) {
+      if (confirm("Delete this membership plan?")) {
+        appState.plans = appState.plans.filter(pl => pl.id !== id);
+        saveState();
+        renderPublicSite();
+        populateCmsFields();
+      }
+    }
+
+    function openNewTrainerModal() {
+      const name = prompt("Trainer Full Name:");
+      if (!name) return;
+      const role = prompt("Role & Designation:", "Senior Fitness Coach");
+      const qualifications = prompt("Certifications:", "ACE / K11 / CPR Certified");
+      const specialty = prompt("Specialty:", "Strength & Mobility");
+
+      appState.trainers.push({
+        id: "t-" + Date.now(),
+        name,
+        role: role || "Fitness Trainer",
+        qualifications: qualifications || "Certified Instructor",
+        specialty: specialty || "General Conditioning",
+        img: "https://images.unsplash.com/photo-1567013127542-490d757e51fc?q=80&w=600&auto=format&fit=crop"
+      });
+
+      saveState();
+      renderPublicSite();
+      populateCmsFields();
+    }
+
+    function deleteTrainer(id) {
+      if (confirm("Delete this trainer profile?")) {
+        appState.trainers = appState.trainers.filter(t => t.id !== id);
+        saveState();
+        renderPublicSite();
+        populateCmsFields();
+      }
+    }
+
+    // ================= 6. INITIALIZATION =================
+    window.addEventListener("DOMContentLoaded", () => {
+      renderPublicSite();
+    });
+  </script>
+</body>
+</html>
